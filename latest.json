@@ -1,12 +1,12 @@
 {
-  "version_name": "1.1.10",
-  "version_code": 12,
+  "version_name": "1.1.11",
+  "version_code": 13,
   "released_at": "2026-12-23",
-  "notes": "1. 讀取刷卡紀錄更快：每筆紀錄少一次往返\n2. 修正部分紀錄可能被誤判為沒有紀錄的問題",
-  "download_url": "https://github.com/Smart-enGo-Technology-Corp/community-console/releases/download/v1.1.10%2B12/engo-console-v1.1.10_12.apk",
-  "sha256": "bf7712c9acbb1503b947ef086dbb6008b5e53a1ca1a8ce752952610b2284c204",
-  "size": 54325070,
+  "notes": "1. 右上角帳號選單新增「版本更新」，可查看目前版本並手動檢查更新\n2. 登出需輸入密碼確認，避免誤按造成停止收集\n3. 上方帳號改為遮罩顯示\n4. 修正更新提示與狀態列重疊的版面問題",
+  "download_url": "https://github.com/Smart-enGo-Technology-Corp/community-console/releases/download/v1.1.11%2B13/engo-console-v1.1.11_13.apk",
+  "sha256": "60a14aa33988c838fc5003bc85684abe43e6e38609545e962cf87ebe8f891ac0",
+  "size": 54423574,
   "force_update": false,
   "auto_install": false,
-  "size_bytes": 54325070
+  "size_bytes": 54423574
 }
