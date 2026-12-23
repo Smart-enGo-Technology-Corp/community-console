@@ -21,7 +21,8 @@
   .date { color: var(--muted); font-size: .8rem; margin-left: .5rem; }
   .notes { color: var(--muted); font-size: .9rem; margin-top: .5rem; white-space: pre-wrap; }
   a.dl { display: block; text-align: center; text-decoration: none; background: var(--accent); color: var(--accent-text); border-radius: 10px; padding: .75rem; font-weight: 600; margin-top: .85rem; }
-  .hint { color: var(--muted); font-size: .8rem; margin-top: .5rem; }
+  .hint { color: var(--muted); font-size: .8rem; margin-top: .5rem; overflow-wrap: anywhere; }
+  .hint a { color: inherit; }
   ol, ul { padding-left: 1.3rem; font-size: .92rem; }
   li { margin: .3rem 0; }
   code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: .82rem; background: rgba(127,127,127,.15); padding: .05rem .3rem; border-radius: 4px; }
@@ -37,8 +38,9 @@
     <h2>最新版本</h2>
     <div><span class="ver" id="ver">讀取中…</span><span class="date" id="date"></span></div>
     <div class="notes" id="notes"></div>
-    <a class="dl" href="https://inside.smtengo.com/system/console-app" rel="noopener">登入後台下載 APK</a>
-    <p class="hint">APK 不公開。請用平台管理帳號登入後台，在「系統管理 → 管理中心平板版本」下載；已裝好的平板會自動提示更新，不必手動下載。</p>
+    <a class="dl" id="dl" href="https://github.com/smart-engo-technology-corp/community-console/releases/latest" rel="noopener">下載 APK</a>
+    <p class="hint" id="sha"></p>
+    <p class="hint">已裝好的平板會自動提示更新，不必手動下載；這裡給第一次接線安裝用。歷史版本見 <a href="https://github.com/smart-engo-technology-corp/community-console/releases" rel="noopener">Releases</a>（保留最新 20 版）。</p>
   </div>
 
   <div class="card">
@@ -54,7 +56,7 @@
   <div class="card">
     <h2>第一次安裝</h2>
     <ol>
-      <li>在後台下載最新版 APK。</li>
+      <li>按上面的「下載 APK」取得最新版。</li>
       <li>用下面附錄的接線方式安裝到平板（第一次一定要接線）。</li>
       <li>如果平板要求，到「設定 → 應用程式 → 特殊應用程式存取權 → 安裝不明應用程式」，允許本 App 安裝更新。</li>
       <li>開啟 App，用社區的管理帳號登入，確認門禁頁顯示已連線。</li>
@@ -82,6 +84,12 @@
       document.getElementById('ver').textContent = `v${j.version_name}（${j.version_code}）`
       document.getElementById('date').textContent = j.released_at || ''
       document.getElementById('notes').textContent = j.notes || ''
+      if (j.download_url) {
+        const a = document.getElementById('dl')
+        a.href = j.download_url
+        if (j.size_bytes) a.textContent = `下載 APK（${(j.size_bytes / 1024 / 1024).toFixed(1)} MB）`
+      }
+      if (j.sha256) document.getElementById('sha').textContent = `SHA-256：${j.sha256}`
     })
     .catch(() => { document.getElementById('ver').textContent = '版本資訊暫時讀不到' })
 </script>
