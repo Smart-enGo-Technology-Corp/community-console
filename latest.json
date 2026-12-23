@@ -1,12 +1,12 @@
 {
-  "version_name": "1.1.12",
-  "version_code": 14,
-  "released_at": "2026-12-23",
-  "notes": "1. 收集暫停時改為背景自動恢復，不再需要手動按恢復\n2. 修正門禁設備回覆延遲時可能誤判而暫停收集的問題\n3. 彈窗按鍵改為等寬、有邊框，較容易點選",
-  "download_url": "https://github.com/Smart-enGo-Technology-Corp/community-console/releases/download/v1.1.12%2B14/engo-console-v1.1.12_14.apk",
-  "sha256": "1f8824bf75200b2faaedbeef55c26c52618ea33bd967b5400a8363e55dd05e0e",
-  "size": 54325270,
+  "version_name": "1.1.13",
+  "version_code": 15,
+  "released_at": "2026-12-24",
+  "notes": "1. 平板改用配對碼綁定社區，不再使用後台帳號密碼；已登入的平板更新後會自動轉換，不需重新設定\n2. 左側選單新增「設定」：外觀、語言、版本更新、登出都集中在這一頁，右上角帳號移除\n3. 修正橫向時鍵盤蓋住彈窗輸入框的問題\n4. 修正網路較晚連上時門禁頁不會自動重新載入的問題",
+  "download_url": "https://github.com/Smart-enGo-Technology-Corp/community-console/releases/download/v1.1.13%2B15/engo-console-v1.1.13_15.apk",
+  "sha256": "deeb8729acaec8fce6de90bfe2139c97abd0dfe5d3b9a1cd1c093cf18af657eb",
+  "size": 54473390,
   "force_update": false,
   "auto_install": true,
-  "size_bytes": 54325270
+  "size_bytes": 54473390
 }

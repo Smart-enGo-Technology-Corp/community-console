@@ -1,6 +1,17 @@
 {
   "versions": [
     {
+      "version_name": "1.1.13",
+      "version_code": 15,
+      "released_at": "2026-12-24",
+      "notes": "1. 平板改用配對碼綁定社區，不再使用後台帳號密碼；已登入的平板更新後會自動轉換，不需重新設定\n2. 左側選單新增「設定」：外觀、語言、版本更新、登出都集中在這一頁，右上角帳號移除\n3. 修正橫向時鍵盤蓋住彈窗輸入框的問題\n4. 修正網路較晚連上時門禁頁不會自動重新載入的問題",
+      "download_url": "https://github.com/Smart-enGo-Technology-Corp/community-console/releases/download/v1.1.13%2B15/engo-console-v1.1.13_15.apk",
+      "sha256": "deeb8729acaec8fce6de90bfe2139c97abd0dfe5d3b9a1cd1c093cf18af657eb",
+      "size": 54473390,
+      "force_update": false,
+      "auto_install": true
+    },
+    {
       "version_name": "1.1.12",
       "version_code": 14,
       "released_at": "2026-12-23",
