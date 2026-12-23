@@ -1,0 +1,15 @@
+{
+  "versions": [
+    {
+      "version_name": "1.1.9",
+      "version_code": 11,
+      "released_at": "2026-12-23",
+      "notes": "1. 後台可查看各門收集狀態，並可遠端恢復收集\n2. 收集更穩定：重複紀錄自動略過，不再需要手動按恢復\n3. 忙碌的門一次讀取更多紀錄，補資料更快\n4. 新增 App 內版本更新，之後有新版會自動提示\n5. 斷線後自動重新連線更快\n6. 刷卡紀錄改為依刷卡時間排序，並顯示各門尚未收取的筆數",
+      "download_url": "https://github.com/Smart-enGo-Technology-Corp/community-console/releases/download/v1.1.9%2B11/engo-console-v1.1.9_11.apk",
+      "sha256": "d6b4a47438e4e8e9a81aa7011f6b67b0c2efa58d8a1fd49e647bb5c39dfe76e0",
+      "size": 54325066,
+      "force_update": false,
+      "auto_install": false
+    }
+  ]
+}
