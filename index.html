@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Engo 管理中心平板 App</title>
+<style>
+  :root { --bg: #f6f8fa; --card: #ffffff; --text: #1f2328; --muted: #656d76; --accent: #1a7f37; --accent-text: #ffffff; --border: #d1d9e0; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #0d1117; --card: #161b22; --text: #e6edf3; --muted: #8b949e; --accent: #238636; --accent-text: #ffffff; --border: #30363d; }
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: var(--bg); color: var(--text); font-family: -apple-system, "PingFang TC", "Noto Sans TC", sans-serif; padding: 1.5rem 1rem 3rem; line-height: 1.6; }
+  main { max-width: 680px; margin: 0 auto; }
+  h1 { font-size: 1.4rem; margin-bottom: .25rem; }
+  h2 { font-size: 1.05rem; margin: 0 0 .5rem; }
+  .sub { color: var(--muted); font-size: .9rem; margin-bottom: 1.5rem; }
+  .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 1rem 1.25rem; margin-bottom: 1rem; }
+  .ver { font-size: 1.15rem; font-weight: 700; }
+  .date { color: var(--muted); font-size: .8rem; margin-left: .5rem; }
+  .notes { color: var(--muted); font-size: .9rem; margin-top: .5rem; white-space: pre-wrap; }
+  a.dl { display: block; text-align: center; text-decoration: none; background: var(--accent); color: var(--accent-text); border-radius: 10px; padding: .75rem; font-weight: 600; margin-top: .85rem; }
+  .hint { color: var(--muted); font-size: .8rem; margin-top: .5rem; }
+  ol, ul { padding-left: 1.3rem; font-size: .92rem; }
+  li { margin: .3rem 0; }
+  code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: .82rem; background: rgba(127,127,127,.15); padding: .05rem .3rem; border-radius: 4px; }
+  details summary { cursor: pointer; font-weight: 600; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Engo 管理中心平板 App</h1>
+  <p class="sub">裝在社區管理中心平板上，給值班人員使用：直接連社區的門禁設備收集刷卡紀錄、上傳 Engo 後台，並執行後台下發的卡片與樓層權限同步。</p>
+
+  <div class="card" id="latest">
+    <h2>最新版本</h2>
+    <div><span class="ver" id="ver">讀取中…</span><span class="date" id="date"></span></div>
+    <div class="notes" id="notes"></div>
+    <a class="dl" href="https://inside.smtengo.com/system/console-app" rel="noopener">登入後台下載 APK</a>
+    <p class="hint">APK 不公開。請用平台管理帳號登入後台，在「系統管理 → 管理中心平板版本」下載；已裝好的平板會自動提示更新，不必手動下載。</p>
+  </div>
+
+  <div class="card">
+    <h2>平板自動更新</h2>
+    <ol>
+      <li>後台發佈新版後，連線中的平板上方會出現「有新版本」提示。</li>
+      <li>值班人員按「更新」，平板會自己下載並確認檔案完整。</li>
+      <li>平板會直接安裝並自動重啟；若跳出系統的安裝畫面，按「安裝」即可。</li>
+      <li>標示「強制更新」的版本，舊版會被鎖住，更新完才能繼續使用。</li>
+    </ol>
+  </div>
+
+  <div class="card">
+    <h2>第一次安裝</h2>
+    <ol>
+      <li>在後台下載最新版 APK。</li>
+      <li>用下面附錄的接線方式安裝到平板（第一次一定要接線）。</li>
+      <li>如果平板要求，到「設定 → 應用程式 → 特殊應用程式存取權 → 安裝不明應用程式」，允許本 App 安裝更新。</li>
+      <li>開啟 App，用社區的管理帳號登入，確認門禁頁顯示已連線。</li>
+    </ol>
+  </div>
+
+  <div class="card">
+    <details>
+      <summary>附錄：接線安裝（adb）</summary>
+      <ol>
+        <li>電腦安裝 Android platform-tools（內含 <code>adb</code>）。</li>
+        <li>平板開啟「開發人員選項 → USB 偵錯」，用 USB 線接上電腦，平板上允許此電腦偵錯。</li>
+        <li>確認連上：<code>adb devices</code> 要看到一台 <code>device</code>。</li>
+        <li>安裝或覆蓋舊版：<code>adb install -r engo-console-&lt;版本代碼&gt;.apk</code></li>
+        <li>出現 <code>Success</code> 後拔線，開啟 App 確認版本（左側選單最下方）。</li>
+      </ol>
+      <p class="hint">版本代碼只能往上；裝不上通常是拿到比平板上更舊的 APK，或簽章不是平板專用的那一把。</p>
+    </details>
+  </div>
+</main>
+<script>
+  fetch('latest.json', { cache: 'no-store' })
+    .then((r) => r.json())
+    .then((j) => {
+      document.getElementById('ver').textContent = `v${j.version_name}（${j.version_code}）`
+      document.getElementById('date').textContent = j.released_at || ''
+      document.getElementById('notes').textContent = j.notes || ''
+    })
+    .catch(() => { document.getElementById('ver').textContent = '版本資訊暫時讀不到' })
+</script>
+</body>
+</html>
