@@ -1,12 +1,12 @@
 {
-  "version_name": "1.1.13",
-  "version_code": 15,
-  "released_at": "2026-12-24",
-  "notes": "1. 平板改用配對碼綁定社區，不再使用後台帳號密碼；已登入的平板更新後會自動轉換，不需重新設定\n2. 左側選單新增「設定」：外觀、語言、版本更新、登出都集中在這一頁，右上角帳號移除\n3. 修正橫向時鍵盤蓋住彈窗輸入框的問題\n4. 修正網路較晚連上時門禁頁不會自動重新載入的問題",
-  "download_url": "https://github.com/Smart-enGo-Technology-Corp/community-console/releases/download/v1.1.13%2B15/engo-console-v1.1.13_15.apk",
-  "sha256": "deeb8729acaec8fce6de90bfe2139c97abd0dfe5d3b9a1cd1c093cf18af657eb",
-  "size": 54473390,
+  "version_name": "1.1.14",
+  "version_code": 16,
+  "released_at": "2026-12-25",
+  "notes": "1. 支援住戶用手機 App 遠端開門，並記錄每一次手機開門\n2. 新增車道系統：站號、車輛名單、進出紀錄\n3. 後台可遠端截取平板畫面\n4. 寫入磁卡或樓層逾時會自動重試\n5. 站號清單移除門狀態欄；刷卡紀錄的站號篩選列出所有啟用的站號",
+  "download_url": "https://github.com/Smart-enGo-Technology-Corp/community-console/releases/download/v1.1.14%2B16/engo-console-v1.1.14_16.apk",
+  "sha256": "55370525e482835beb7a2d9c4cfe1cdd38ae435fbf0c37d87bb1661c31880086",
+  "size": 55521574,
   "force_update": false,
-  "auto_install": true,
-  "size_bytes": 54473390
+  "auto_install": false,
+  "size_bytes": 55521574
 }

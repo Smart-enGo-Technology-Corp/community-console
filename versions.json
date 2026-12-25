@@ -1,6 +1,17 @@
 {
   "versions": [
     {
+      "version_name": "1.1.14",
+      "version_code": 16,
+      "released_at": "2026-12-25",
+      "notes": "1. 支援住戶用手機 App 遠端開門，並記錄每一次手機開門\n2. 新增車道系統：站號、車輛名單、進出紀錄\n3. 後台可遠端截取平板畫面\n4. 寫入磁卡或樓層逾時會自動重試\n5. 站號清單移除門狀態欄；刷卡紀錄的站號篩選列出所有啟用的站號",
+      "download_url": "https://github.com/Smart-enGo-Technology-Corp/community-console/releases/download/v1.1.14%2B16/engo-console-v1.1.14_16.apk",
+      "sha256": "55370525e482835beb7a2d9c4cfe1cdd38ae435fbf0c37d87bb1661c31880086",
+      "size": 55521574,
+      "force_update": false,
+      "auto_install": false
+    },
+    {
       "version_name": "1.1.13",
       "version_code": 15,
       "released_at": "2026-12-24",
