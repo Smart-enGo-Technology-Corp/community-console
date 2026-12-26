@@ -1,6 +1,17 @@
 {
   "versions": [
     {
+      "version_name": "1.1.15",
+      "version_code": 17,
+      "released_at": "2026-12-27",
+      "notes": "1. 紀錄會區分是住戶用手機開門、管理中心開門，還是現場按鍵開門。\n2. 後台設為失效的門，站號清單不再顯示開門鍵。\n3. 支援從後台校正車道控制器的時間。",
+      "download_url": "https://github.com/Smart-enGo-Technology-Corp/community-console/releases/download/v1.1.15%2B17/engo-console-v1.1.15_17.apk",
+      "sha256": "ce095c80386ee7c1163240b3ce3bad20fe74f2323e8deeb13fe307b9c861db27",
+      "size": 55537958,
+      "force_update": false,
+      "auto_install": false
+    },
+    {
       "version_name": "1.1.14",
       "version_code": 16,
       "released_at": "2026-12-25",
