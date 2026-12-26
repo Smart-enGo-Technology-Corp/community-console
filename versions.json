@@ -1,6 +1,17 @@
 {
   "versions": [
     {
+      "version_name": "1.1.16",
+      "version_code": 18,
+      "released_at": "2026-12-27",
+      "notes": "進出紀錄與刷卡紀錄改用事件下拉篩選，App 開門併入同一份清單",
+      "download_url": "https://github.com/Smart-enGo-Technology-Corp/community-console/releases/download/v1.1.16%2B18/engo-console-v1.1.16_18.apk",
+      "sha256": "5524ac2713ab2aa9a9c8cfd286b67aaf6a1e65363d583cb07136481c99178518",
+      "size": 55521570,
+      "force_update": false,
+      "auto_install": false
+    },
+    {
       "version_name": "1.1.15",
       "version_code": 17,
       "released_at": "2026-12-27",
