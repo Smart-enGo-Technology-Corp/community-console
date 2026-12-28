@@ -1,12 +1,12 @@
 {
-  "version_name": "1.1.17",
-  "version_code": 19,
-  "released_at": "2026-12-27",
-  "notes": "磁卡庫拿掉 701 字樣，別名欄改為他戶授權",
-  "download_url": "https://github.com/Smart-enGo-Technology-Corp/community-console/releases/download/v1.1.17%2B19/engo-console-v1.1.17_19.apk",
-  "sha256": "0ffd4a0dfccd255ca3096c5313043269dcbac7feed13cf8b9a2b9e63e0c23c4c",
-  "size": 55521574,
+  "version_name": "1.1.18",
+  "version_code": 20,
+  "released_at": "2026-12-28",
+  "notes": "點刷卡紀錄、車輛進出紀錄可以看詳情，還沒登記的磁卡、車牌或 eTag 可以直接新增；新增平面圖頁。",
+  "download_url": "https://github.com/Smart-enGo-Technology-Corp/community-console/releases/download/v1.1.18%2B20/engo-console-v1.1.18_20.apk",
+  "sha256": "e87be8c071578d79303c98cf7f1fb58df6a25783119f035f6900f36e5637e2ca",
+  "size": 57160326,
   "force_update": false,
   "auto_install": false,
-  "size_bytes": 55521574
+  "size_bytes": 57160326
 }
