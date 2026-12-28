@@ -1,12 +1,12 @@
 {
-  "version_name": "1.1.18",
-  "version_code": 20,
-  "released_at": "2026-12-28",
-  "notes": "點刷卡紀錄、車輛進出紀錄可以看詳情，還沒登記的磁卡、車牌或 eTag 可以直接新增；新增平面圖頁。",
-  "download_url": "https://github.com/Smart-enGo-Technology-Corp/community-console/releases/download/v1.1.18%2B20/engo-console-v1.1.18_20.apk",
-  "sha256": "e87be8c071578d79303c98cf7f1fb58df6a25783119f035f6900f36e5637e2ca",
+  "version_name": "1.1.19",
+  "version_code": 21,
+  "released_at": "2026-12-29",
+  "notes": "新增車輛時，車位只列出該戶自己的車位；同一個車位可以登記多台車。",
+  "download_url": "https://github.com/Smart-enGo-Technology-Corp/community-console/releases/download/v1.1.19%2B21/engo-console-v1.1.19_21.apk",
+  "sha256": "060e2e4b266f2624206fd4466046ed2f666f0d40d133bb15f4c2534c08393c5d",
   "size": 57160326,
   "force_update": false,
-  "auto_install": false,
+  "auto_install": true,
   "size_bytes": 57160326
 }
