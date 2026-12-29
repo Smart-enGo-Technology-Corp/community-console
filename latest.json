@@ -1,12 +1,12 @@
 {
-  "version_name": "1.1.19",
-  "version_code": 21,
+  "version_name": "1.1.20",
+  "version_code": 22,
   "released_at": "2026-12-29",
-  "notes": "新增車輛時，車位只列出該戶自己的車位；同一個車位可以登記多台車。",
-  "download_url": "https://github.com/Smart-enGo-Technology-Corp/community-console/releases/download/v1.1.19%2B21/engo-console-v1.1.19_21.apk",
-  "sha256": "060e2e4b266f2624206fd4466046ed2f666f0d40d133bb15f4c2534c08393c5d",
-  "size": 57160326,
+  "notes": "刷不過但已經登記的磁卡，可以在刷卡紀錄直接「強制更新」，也能順便改戶號。後台新增、修改或刪除磁卡後，平板會馬上更新。新增車輛時，只有機車位的住戶會自動選「機車」。另外加入平板運作狀況回報，方便遠端維護。",
+  "download_url": "https://github.com/Smart-enGo-Technology-Corp/community-console/releases/download/v1.1.20%2B22/engo-console-v1.1.20_22.apk",
+  "sha256": "87e22c795e024f60b68d5b874b0b9b07717321f13408c41280cb94a4ce501488",
+  "size": 57340554,
   "force_update": false,
   "auto_install": true,
-  "size_bytes": 57160326
+  "size_bytes": 57340554
 }

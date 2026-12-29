@@ -1,6 +1,17 @@
 {
   "versions": [
     {
+      "version_name": "1.1.20",
+      "version_code": 22,
+      "released_at": "2026-12-29",
+      "notes": "刷不過但已經登記的磁卡，可以在刷卡紀錄直接「強制更新」，也能順便改戶號。後台新增、修改或刪除磁卡後，平板會馬上更新。新增車輛時，只有機車位的住戶會自動選「機車」。另外加入平板運作狀況回報，方便遠端維護。",
+      "download_url": "https://github.com/Smart-enGo-Technology-Corp/community-console/releases/download/v1.1.20%2B22/engo-console-v1.1.20_22.apk",
+      "sha256": "87e22c795e024f60b68d5b874b0b9b07717321f13408c41280cb94a4ce501488",
+      "size": 57340554,
+      "force_update": false,
+      "auto_install": true
+    },
+    {
       "version_name": "1.1.19",
       "version_code": 21,
       "released_at": "2026-12-29",
